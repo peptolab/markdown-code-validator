@@ -1,0 +1,22 @@
+parameters:
+    level: max
+    paths:
+        - src
+
+    # Ignore patterns for generated or vendor files
+    excludePaths:
+        - vendor
+
+    # Check PHP version compatibility
+    phpVersion: 80100
+
+    # Enable stricter rules
+    checkMissingIterableValueType: true
+    checkGenericClassInNonGenericObjectType: true
+    checkBenevolentUnionTypes: true
+
+    # Report unused parameters and variables
+    reportUnmatchedIgnoredErrors: true
+
+    # Stricter type checking
+    treatPhpDocTypesAsCertain: false
