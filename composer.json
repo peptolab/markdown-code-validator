@@ -1,13 +1,13 @@
 {
-    "name": "yourusername/markdown-code-validator",
+    "name": "peptolab/markdown-code-validator",
     "description": "Professional PHP tool for validating code examples in Markdown documentation",
     "type": "library",
     "keywords": ["markdown", "validator", "documentation", "code-quality", "testing", "laminas", "mezzio"],
     "license": "MIT",
     "authors": [
         {
-            "name": "Your Name",
-            "email": "your.email@example.com"
+            "name": "Peptolab",
+            "email": "info@peptolab.com"
         }
     ],
     "require": {

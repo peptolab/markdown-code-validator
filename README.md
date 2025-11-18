@@ -45,13 +45,13 @@ Developers mark examples with simple comments:
 ## Installation
 
 ```bash
-composer require yourusername/markdown-code-validator --dev
+composer require peptolab/markdown-code-validator --dev
 ```
 
 Or install globally:
 
 ```bash
-composer global require yourusername/markdown-code-validator
+composer global require peptolab/markdown-code-validator
 ```
 
 ## Quick Start
